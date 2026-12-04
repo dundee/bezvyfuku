@@ -12,5 +12,7 @@
 	"routes": [
 		{ "pattern": "bezvyfuku.cz", "custom_domain": true },
 		{ "pattern": "www.bezvyfuku.cz", "custom_domain": true }
-	]
+	],
+	// Náhledy (`npx wrangler preview`), např. pro větve; nastavení výše platí i pro ně.
+	"previews": {}
 }
