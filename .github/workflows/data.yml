@@ -4,8 +4,8 @@ name: Data
 
 on:
   schedule:
-    # Vypis vychazi 12. dne v mesici. Kdyz se zpozdi, chytne ho nektery z dalsich dni.
-    - cron: "0 6 12-25 * *"
+    # Vypis vychazi na zacatku mesice. Kdyz se zpozdi, chytne ho nektery z dalsich dni.
+    - cron: "0 6 3-20 * *"
   workflow_dispatch:
     inputs:
       force:
